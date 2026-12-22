@@ -1,0 +1,24 @@
+# Build output
+*.apk
+*.idsig
+*.aab
+app/build/
+build/
+.gradle/
+local.properties
+
+# Kerja lokal / toolchain
+.work/
+
+# Signing & rahasia
+*.keystore
+*.jks
+keystore.properties
+*.env
+.env*
+credentials*
+*secret*
+
+# Data pengguna / profil
+*.json.bak
+profiles*.json
